@@ -170,6 +170,7 @@ include::partial$nav-adrs.adoc[]
 *** xref:framework/framework-2-0/adrs/0015-logging.adoc[]
 *** xref:framework/framework-2-0/adrs/0016-monitoring-alerting.adoc[]
 *** xref:framework/framework-2-0/adrs/0017-nested-services.adoc[]
+*** xref:framework/framework-2-0/adrs/0018-custom-health-checks.adoc[]
 
 * Control Plane
 ** xref:control-plane/central-control-plane-arch.adoc[]
