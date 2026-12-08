@@ -1,0 +1,22 @@
+= ADR0014 - Billing for Claims
+
+:adr_author:    Nick Marti
+:adr_owner:     Schedar
+:adr_reviewers: Schedar
+:adr_date:      2026-12-08
+:adr_upd_date:  -
+:adr_status:    draft
+:adr_tags:      appcat, billing, chrysopoeia, framework, framework-2-0, odoo
+
+## Problem Statement
+
+## High level goals
+
+## Proposals
+
+## Decision
+
+## Consequences
+
+
+Related: xref:framework/framework-2-0/adrs/0014-billing-for-claims.adoc[]
